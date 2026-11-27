@@ -32,7 +32,11 @@ app.use(
 app.all('/api/auth/*', toNodeHandler(auth));
 
 // Security headers & body parser (after Better Auth)
-app.use(helmet({ crossOriginResourcePolicy: { policy: 'cross-origin' } }));
+// /api-docs pakai CDN unpkg — CSP default helmet memblokir script eksternal & inline
+app.use((req, res, next) => {
+  if (req.path.startsWith('/api-docs')) return next();
+  helmet({ crossOriginResourcePolicy: { policy: 'cross-origin' } })(req, res, next);
+});
 app.use(express.json({ limit: '1mb' }));
 
 // Health check
