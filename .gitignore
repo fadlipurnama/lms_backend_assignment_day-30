@@ -4,3 +4,7 @@ node_modules/
 .DS_Store
 dist/
 .vercel/
+
+# Gambar thumbnail di-generate via scripts/generate-thumbnails.js
+# Tidak perlu di-commit ke git
+public/assets/images/courses/

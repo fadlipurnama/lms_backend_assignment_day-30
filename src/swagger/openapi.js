@@ -8,7 +8,7 @@ const spec = {
       'Backend API for LMS — Express + Better Auth + Neon PostgreSQL.\n\n**Auth:** Better Auth session cookie (set automatically on login).\nAll protected endpoints require a valid session.',
   },
   servers: [
-    { url: 'http://localhost:3000', description: 'Local development' },
+    { url: '', description: 'Current server' },
   ],
   tags: [
     { name: 'Health' },
