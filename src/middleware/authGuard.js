@@ -9,22 +9,9 @@ import sql from '../db/db.js';
  */
 export async function requireAuth(req, res, next) {
   try {
-    console.log('[requireAuth] headers:', JSON.stringify({
-      authorization: req.headers['authorization'],
-      cookie: req.headers['cookie'],
-    }));
-
-    const headers = new Headers();
-    if (req.headers['authorization']) {
-      headers.set('authorization', req.headers['authorization']);
-    }
-    if (req.headers['cookie']) {
-      headers.set('cookie', req.headers['cookie']);
-    }
-
-    const session = await auth.api.getSession({ headers });
-
-    console.log('[requireAuth] session:', session ? 'found' : 'null');
+    const session = await auth.api.getSession({
+      headers: fromNodeHeaders(req.headers),
+    });
 
     if (!session || !session.user) {
       return res.status(401).json({ error: 'Unauthorized' });
