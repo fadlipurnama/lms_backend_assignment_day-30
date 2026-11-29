@@ -4,10 +4,27 @@ import sql from '../db/db.js';
 
 /**
  * requireAuth — attaches req.user and req.session.
+ * Supports both session cookie and Bearer token (Authorization header).
  * Returns 401 if no valid session.
  */
 export async function requireAuth(req, res, next) {
   try {
+    // Try Bearer token from Authorization header first
+    const authHeader = req.headers['authorization'];
+    if (authHeader && authHeader.startsWith('Bearer ')) {
+      const token = authHeader.slice(7);
+      const session = await auth.api.getSession({
+        headers: new Headers({ cookie: `better-auth.session_token=${token}` }),
+      });
+
+      if (session?.user) {
+        req.user = session.user;
+        req.session = session.session;
+        return next();
+      }
+    }
+
+    // Fallback to session cookie
     const session = await auth.api.getSession({
       headers: fromNodeHeaders(req.headers),
     });
