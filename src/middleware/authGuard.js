@@ -14,7 +14,9 @@ export async function requireAuth(req, res, next) {
     if (authHeader && authHeader.startsWith('Bearer ')) {
       const token = authHeader.slice(7);
       const session = await auth.api.getSession({
-        headers: new Headers({ cookie: `better-auth.session_token=${token}` }),
+        headers: new Headers({ 
+          authorization: `Bearer ${token}`,
+        }),
       });
 
       if (session?.user) {
