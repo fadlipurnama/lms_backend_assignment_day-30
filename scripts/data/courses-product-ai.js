@@ -2,7 +2,7 @@ export const productAiCourses = [
   {
     title: 'Digital Product Management & Agile Delivery',
     description: 'Learn problem discovery, user interviews, PRD writing, roadmap prioritization, and sprint collaboration with engineering teams.',
-    image: '/assets/images/courses/product-management-agile.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809422/product-management-agile.png',
     slug: 'product-management-agile-discovery',
     price: 59.00, rating: 4.8, reviewCount: 141, featured: true,
     curriculum: { totalSections: 2, totalLessons: 6, totalDuration: '2h 00m', sections: [
@@ -26,7 +26,7 @@ export const productAiCourses = [
   {
     title: 'AI-Assisted Development & Practical Prompting',
     description: 'Accelerate coding, debugging, refactoring, and UI prototyping with structured prompts while keeping full code ownership and review.',
-    image: '/assets/images/courses/ai-assisted-development.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809396/ai-assisted-development.png',
     slug: 'prompt-engineering-ai-assisted-dev',
     price: 45.00, rating: 4.9, reviewCount: 205, featured: false,
     curriculum: { totalSections: 2, totalLessons: 6, totalDuration: '1h 40m', sections: [
