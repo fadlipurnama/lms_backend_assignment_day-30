@@ -14,9 +14,15 @@ export async function requireAuth(req, res, next) {
       cookie: req.headers['cookie'],
     }));
 
-    const session = await auth.api.getSession({
-      headers: fromNodeHeaders(req.headers),
-    });
+    const headers = new Headers();
+    if (req.headers['authorization']) {
+      headers.set('authorization', req.headers['authorization']);
+    }
+    if (req.headers['cookie']) {
+      headers.set('cookie', req.headers['cookie']);
+    }
+
+    const session = await auth.api.getSession({ headers });
 
     console.log('[requireAuth] session:', session ? 'found' : 'null');
 
