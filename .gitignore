@@ -5,6 +5,12 @@ node_modules/
 dist/
 .vercel/
 
+
+
 # Gambar thumbnail di-generate via scripts/generate-thumbnails.js
 # Tidak perlu di-commit ke git
 public/assets/images/courses/
+
+# File data
+scripts/data/devOpsCourses.js
+scripts/data/productAiCourses.js
