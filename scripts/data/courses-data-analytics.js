@@ -2,7 +2,7 @@ export const dataAnalyticsCourses = [
   {
     title: 'Python for Data Analysis & Visualization',
     description: 'Master data manipulation with pandas and NumPy, then create compelling visualizations using Matplotlib and Seaborn.',
-    image: '/assets/images/courses/python-data-analysis.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809423/python-data-analysis.png',
     slug: 'python-data-analysis-visualization',
     price: 89.00, rating: 4.9, reviewCount: 284, featured: true,
     curriculum: { totalSections: 2, totalLessons: 7, totalDuration: '2h 20m', sections: [
@@ -27,7 +27,7 @@ export const dataAnalyticsCourses = [
   {
     title: 'SQL & Business Intelligence Analytics',
     description: 'Learn SQL from the ground up and apply it to real business intelligence workflows. Write queries that answer the questions executives actually ask.',
-    image: '/assets/images/courses/sql-business-intelligence.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809428/sql-business-intelligence.png',
     slug: 'sql-business-intelligence-analytics',
     price: 69.00, rating: 4.8, reviewCount: 231, featured: false,
     curriculum: { totalSections: 2, totalLessons: 7, totalDuration: '2h 05m', sections: [
@@ -52,7 +52,7 @@ export const dataAnalyticsCourses = [
   {
     title: 'Statistics & Probability for Data Analysts',
     description: 'Build the statistical intuition that separates good analysts from great ones, covering distributions, hypothesis testing, and regression without getting lost in pure theory.',
-    image: '/assets/images/courses/statistics-probability.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809429/statistics-probability.png',
     slug: 'statistics-probability-data-analysts',
     price: 59.00, rating: 4.7, reviewCount: 178, featured: false,
     curriculum: { totalSections: 2, totalLessons: 6, totalDuration: '1h 50m', sections: [
@@ -76,7 +76,7 @@ export const dataAnalyticsCourses = [
   {
     title: 'Machine Learning Fundamentals with Python',
     description: 'Understand how machine learning models work by building them from scratch with scikit-learn before applying them to real prediction tasks.',
-    image: '/assets/images/courses/machine-learning-fundamentals.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809415/machine-learning-fundamentals.png',
     slug: 'machine-learning-fundamentals-python',
     price: 89.00, rating: 4.8, reviewCount: 203, featured: false,
     curriculum: { totalSections: 2, totalLessons: 7, totalDuration: '2h 20m', sections: [
@@ -101,7 +101,7 @@ export const dataAnalyticsCourses = [
   {
     title: 'Data Visualization & Storytelling',
     description: 'Turn raw numbers into narratives that drive decisions, covering chart selection, color theory, and presentation design.',
-    image: '/assets/images/courses/data-visualization-storytelling.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809402/data-visualization-storytelling.png',
     slug: 'data-visualization-storytelling',
     price: 49.00, rating: 4.8, reviewCount: 159, featured: false,
     curriculum: { totalSections: 2, totalLessons: 6, totalDuration: '1h 50m', sections: [
@@ -125,7 +125,7 @@ export const dataAnalyticsCourses = [
   {
     title: 'Interactive Dashboards & BI Tools',
     description: 'Build production-ready interactive dashboards using Tableau, Power BI, and Plotly Dash, and learn when to use each tool.',
-    image: '/assets/images/courses/interactive-dashboards-bi.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809412/interactive-dashboards-bi.png',
     slug: 'interactive-dashboards-bi-tools',
     price: 79.00, rating: 4.7, reviewCount: 142, featured: false,
     curriculum: { totalSections: 2, totalLessons: 7, totalDuration: '2h 20m', sections: [
@@ -150,7 +150,7 @@ export const dataAnalyticsCourses = [
   {
     title: 'ETL Pipelines & Data Automation with Python',
     description: 'Design and build reliable extract-transform-load pipelines using Python, Apache Airflow, and cloud storage, then automate them to run on a schedule.',
-    image: '/assets/images/courses/etl-pipelines-automation.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809407/etl-pipelines-automation.png',
     slug: 'etl-pipelines-data-automation-python',
     price: 79.00, rating: 4.7, reviewCount: 112, featured: false,
     curriculum: { totalSections: 2, totalLessons: 7, totalDuration: '2h 20m', sections: [
@@ -175,7 +175,7 @@ export const dataAnalyticsCourses = [
   {
     title: 'Natural Language Processing Basics',
     description: 'Learn how computers read text: from tokenization and TF-IDF through sentiment analysis and named entity recognition, all implemented in Python with NLTK and spaCy.',
-    image: '/assets/images/courses/natural-language-processing.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809417/natural-language-processing.png',
     slug: 'natural-language-processing-basics',
     price: 69.00, rating: 4.6, reviewCount: 98, featured: false,
     curriculum: { totalSections: 2, totalLessons: 6, totalDuration: '1h 55m', sections: [
@@ -199,7 +199,7 @@ export const dataAnalyticsCourses = [
   {
     title: 'A/B Testing & Experimentation for Products',
     description: 'Run statistically sound A/B tests covering experiment design, sample size calculation, and avoiding common mistakes that lead to false positives.',
-    image: '/assets/images/courses/ab-testing-experimentation.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809396/ab-testing-experimentation.png',
     slug: 'ab-testing-experimentation-products',
     price: 59.00, rating: 4.8, reviewCount: 167, featured: false,
     curriculum: { totalSections: 2, totalLessons: 6, totalDuration: '1h 55m', sections: [
@@ -223,7 +223,7 @@ export const dataAnalyticsCourses = [
   {
     title: 'Cohort Analysis & Retention Metrics',
     description: 'Build cohort tables from raw event data, track retention curves, and diagnose the moments where users disengage using SQL and Python.',
-    image: '/assets/images/courses/cohort-analysis-retention.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809400/cohort-analysis-retention.png',
     slug: 'cohort-analysis-retention-metrics',
     price: 49.00, rating: 4.6, reviewCount: 88, featured: false,
     curriculum: { totalSections: 2, totalLessons: 6, totalDuration: '1h 55m', sections: [
