@@ -20,7 +20,8 @@ export async function requireAuth(req, res, next) {
     req.user = session.user;
     req.session = session.session;
     next();
-  } catch {
+  } catch (err) {
+    console.error('[requireAuth] error:', err?.message, err?.status);
     res.status(401).json({ error: 'Unauthorized' });
   }
 }

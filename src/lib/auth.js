@@ -1,4 +1,5 @@
 import { betterAuth } from 'better-auth';
+import { bearer } from 'better-auth/plugins';
 import pg from 'pg';
 import { env } from '../config/env.js';
 
@@ -16,6 +17,7 @@ export const auth = betterAuth({
     ssl: { rejectUnauthorized: false },
   }),
   trustedOrigins,
+  plugins: [bearer()],
   emailAndPassword: {
     enabled: true,
     minPasswordLength: 8,
