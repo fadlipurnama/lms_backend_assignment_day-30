@@ -2,7 +2,7 @@ export const devOpsCourses = [
   {
     title: 'Git, GitHub & Modern Developer Workflows',
     description: 'Master branching strategies, clean commit history, pull request reviews, conflict resolution, and automated CI checks.',
-    image: '/assets/images/courses/git-github-workflows.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809410/git-github-workflows.png',
     slug: 'git-github-ci-cd-workflows',
     price: 39.00, rating: 4.9, reviewCount: 170, featured: true,
     curriculum: { totalSections: 2, totalLessons: 6, totalDuration: '1h 45m', sections: [
@@ -26,7 +26,7 @@ export const devOpsCourses = [
   {
     title: 'Docker & Containerization for Web Developers',
     description: 'Package frontend, backend, and database services into reproducible containers using Dockerfiles and Docker Compose.',
-    image: '/assets/images/courses/docker-containerization.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809406/docker-containerization.png',
     slug: 'docker-containerization-for-devs',
     price: 54.00, rating: 4.8, reviewCount: 115, featured: false,
     curriculum: { totalSections: 2, totalLessons: 6, totalDuration: '2h 00m', sections: [
@@ -247,7 +247,7 @@ export const devOpsCourses = [
   {
     title: 'Web Performance Optimization & Technical SEO',
     description: 'Improve Core Web Vitals, bundle size, asset loading, and search crawlability for faster and more discoverable web apps.',
-    image: '/assets/images/courses/web-performance-seo.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809439/web-performance-seo.png',
     slug: 'web-performance-seo-optimization',
     price: 45.00, rating: 4.7, reviewCount: 88, featured: false,
     curriculum: { totalSections: 2, totalLessons: 5, totalDuration: '1h 35m', sections: [
