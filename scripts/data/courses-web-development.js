@@ -5,7 +5,7 @@ export const webDevCourses = [
   {
     title: 'Frontend Developer with React.js',
     description: 'Master modern component architecture, Hooks, state management, and API integration to build fast, responsive user interfaces.',
-    image: '/assets/images/courses/frontend-reactjs.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809408/frontend-reactjs.png',
     slug: 'frontend-developer-with-reactjs',
     price: 49.00, rating: 4.9, reviewCount: 240, featured: true,
     curriculum: {
@@ -34,7 +34,7 @@ export const webDevCourses = [
   {
     title: 'Full-Stack JavaScript MERN Bootcamp',
     description: 'Build end-to-end web applications from scratch using MongoDB, Express.js, React, and Node.js with JWT authentication.',
-    image: '/assets/images/courses/fullstack-mern.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809409/fullstack-mern.png',
     slug: 'full-stack-javascript-mern',
     price: 79.00, rating: 4.8, reviewCount: 196, featured: false,
     curriculum: {
@@ -63,7 +63,7 @@ export const webDevCourses = [
   {
     title: 'Full-Stack Next.js & Laravel Development',
     description: 'Combine Next.js frontend performance with Laravel REST API backend, Sanctum authentication, and relational database design.',
-    image: '/assets/images/courses/fullstack-nextjs-laravel.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809410/fullstack-nextjs-laravel.png',
     slug: 'full-stack-nextjs-laravel',
     price: 89.00, rating: 4.9, reviewCount: 164, featured: false,
     curriculum: {
@@ -92,7 +92,7 @@ export const webDevCourses = [
   {
     title: 'TypeScript for Modern Web Applications',
     description: 'Write safer, maintainable JavaScript using static typing, generics, utility types, and strict type patterns in React projects.',
-    image: '/assets/images/courses/typescript-modern-web.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809433/typescript-modern-web.png',
     slug: 'typescript-for-modern-web',
     price: 45.00, rating: 4.9, reviewCount: 134, featured: false,
     curriculum: {
@@ -120,7 +120,7 @@ export const webDevCourses = [
   {
     title: 'Next.js App Router & Full-Stack SSR',
     description: 'Build SEO-friendly, high-speed web apps using Server Components, Server Actions, streaming UI, and route handlers.',
-    image: '/assets/images/courses/nextjs-app-router.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809418/nextjs-app-router.png',
     slug: 'nextjs-app-router-mastery',
     price: 59.00, rating: 4.8, reviewCount: 178, featured: false,
     curriculum: {
@@ -148,7 +148,7 @@ export const webDevCourses = [
   {
     title: 'Tailwind CSS & Responsive UI Engineering',
     description: 'Craft clean, consistent, and responsive interfaces rapidly using utility-first styling, custom themes, and accessible patterns.',
-    image: '/assets/images/courses/tailwind-responsive-ui.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809432/tailwind-responsive-ui.png',
     slug: 'tailwind-css-responsive-ui',
     price: 35.00, rating: 4.7, reviewCount: 121, featured: false,
     curriculum: {
@@ -175,7 +175,7 @@ export const webDevCourses = [
   {
     title: 'Backend API Engineering with Node.js & Express',
     description: 'Design scalable RESTful APIs with clean layered architecture, input validation, authentication, error handling, and logging.',
-    image: '/assets/images/courses/nodejs-express-api.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809419/nodejs-express-api.png',
     slug: 'nodejs-express-rest-api',
     price: 55.00, rating: 4.8, reviewCount: 156, featured: false,
     curriculum: {
@@ -203,7 +203,7 @@ export const webDevCourses = [
   {
     title: 'Relational Database & Prisma ORM with PostgreSQL',
     description: 'Model normalized relational schemas, write clean migrations, optimize queries, and handle transactions with PostgreSQL and Prisma.',
-    image: '/assets/images/courses/postgresql-prisma-db.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809421/postgresql-prisma-db.png',
     slug: 'postgresql-prisma-database-design',
     price: 59.00, rating: 4.9, reviewCount: 110, featured: false,
     curriculum: {
@@ -230,7 +230,7 @@ export const webDevCourses = [
   {
     title: 'State Management & Server State in React',
     description: 'Compare local, global, and server state patterns in React to avoid prop drilling, race conditions, and unnecessary re-renders.',
-    image: '/assets/images/courses/react-state-fetching.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809424/react-state-fetching.png',
     slug: 'state-management-data-fetching-react',
     price: 49.00, rating: 4.8, reviewCount: 131, featured: false,
     curriculum: {
@@ -257,7 +257,7 @@ export const webDevCourses = [
   {
     title: 'Semantic HTML, CSS Architecture & Web Accessibility',
     description: 'Build inclusive, keyboard-friendly, and maintainable web layouts following semantic HTML, ARIA basics, and WCAG principles.',
-    image: '/assets/images/courses/web-accessibility-a11y.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809438/web-accessibility-a11y.png',
     slug: 'responsive-web-design-accessibility',
     price: 35.00, rating: 4.7, reviewCount: 98, featured: false,
     curriculum: {
@@ -283,7 +283,7 @@ export const webDevCourses = [
   {
     title: 'Frontend Testing & UI Quality Assurance',
     description: 'Catch regressions early by testing components, user interactions, forms, and edge states with confidence before release.',
-    image: '/assets/images/courses/frontend-testing-qa.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809409/frontend-testing-qa.png',
     slug: 'frontend-testing-quality-assurance',
     price: 45.00, rating: 4.8, reviewCount: 104, featured: false,
     curriculum: {
@@ -310,7 +310,7 @@ export const webDevCourses = [
   {
     title: 'JavaScript ES2024 Deep Dive',
     description: 'Master modern JavaScript features including async iterators, pattern matching, temporal API, and advanced array methods for professional development.',
-    image: '/assets/images/courses/javascript-es2024.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809412/javascript-es2024.png',
     slug: 'javascript-es2024-deep-dive',
     price: 42.00, rating: 4.8, reviewCount: 143, featured: false,
     curriculum: {
@@ -338,7 +338,7 @@ export const webDevCourses = [
   {
     title: 'React Native: Cross-Platform Mobile Apps',
     description: 'Build iOS and Android apps from a single codebase using React Native, Expo, navigation, and native device APIs.',
-    image: '/assets/images/courses/react-native-mobile.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809424/react-native-mobile.png',
     slug: 'react-native-cross-platform-mobile',
     price: 69.00, rating: 4.7, reviewCount: 118, featured: false,
     curriculum: {
@@ -366,7 +366,7 @@ export const webDevCourses = [
   {
     title: 'GraphQL API Design with Apollo',
     description: 'Design and consume flexible GraphQL APIs using Apollo Server and Client, with schema design, resolvers, and real-time subscriptions.',
-    image: '/assets/images/courses/graphql-apollo.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809411/graphql-apollo.png',
     slug: 'graphql-api-design-apollo',
     price: 59.00, rating: 4.8, reviewCount: 97, featured: false,
     curriculum: {
@@ -393,7 +393,7 @@ export const webDevCourses = [
   {
     title: 'Web Security & API Protection Fundamentals',
     description: 'Understand and defend against OWASP Top 10 threats, implement rate limiting, input sanitization, CORS, CSP, and secure auth flows.',
-    image: '/assets/images/courses/web-security-api.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809440/web-security-api.png',
     slug: 'web-security-api-protection',
     price: 65.00, rating: 4.9, reviewCount: 89, featured: false,
     curriculum: {
@@ -421,7 +421,7 @@ export const webDevCourses = [
   {
     title: 'Monorepo & Micro-Frontend Architecture',
     description: 'Scale large frontend codebases using Turborepo, shared component libraries, module federation, and cross-team workflows.',
-    image: '/assets/images/courses/monorepo-microfrontend.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809416/monorepo-microfrontend.png',
     slug: 'monorepo-micro-frontend-architecture',
     price: 74.00, rating: 4.7, reviewCount: 76, featured: false,
     curriculum: {
