@@ -2,7 +2,7 @@ export const uiUxCourses = [
   {
     title: 'Figma for UI Design Fundamentals',
     description: 'Learn Figma from the ground up, covering frames, auto layout, components, and styles to build pixel-perfect UI mockups.',
-    image: '/assets/images/courses/figma-ui-design-fundamentals.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809408/figma-ui-design-fundamentals.png',
     slug: 'figma-ui-design-fundamentals',
     price: 39.00, rating: 4.8, reviewCount: 214, featured: false,
     curriculum: { totalSections: 2, totalLessons: 10, totalDuration: '3h 22m', sections: [
@@ -30,7 +30,7 @@ export const uiUxCourses = [
   {
     title: 'Design Systems & Component Libraries',
     description: 'Build a production-ready design system from scratch, covering naming conventions, token architecture, documentation, and versioning.',
-    image: '/assets/images/courses/design-systems-component-libraries.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809404/design-systems-component-libraries.png',
     slug: 'design-systems-component-libraries',
     price: 69.00, rating: 4.9, reviewCount: 178, featured: false,
     curriculum: { totalSections: 2, totalLessons: 10, totalDuration: '4h 05m', sections: [
@@ -58,7 +58,7 @@ export const uiUxCourses = [
   {
     title: 'Mobile App UI/UX & Interactive Prototyping',
     description: 'Master mobile-first design principles for iOS and Android, then build high-fidelity interactive prototypes that feel like real apps.',
-    image: '/assets/images/courses/mobile-app-uiux-interactive-prototyping.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809416/mobile-app-uiux-interactive-prototyping.png',
     slug: 'mobile-app-uiux-interactive-prototyping',
     price: 59.00, rating: 4.7, reviewCount: 265, featured: false,
     curriculum: { totalSections: 2, totalLessons: 10, totalDuration: '3h 50m', sections: [
@@ -86,7 +86,7 @@ export const uiUxCourses = [
   {
     title: 'UX Research & Usability Testing',
     description: 'Plan, run, and synthesize qualitative and quantitative UX research including interviews, surveys, card sorting, and unmoderated tests.',
-    image: '/assets/images/courses/ux-research-usability-testing.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809437/ux-research-usability-testing.png',
     slug: 'ux-research-usability-testing',
     price: 49.00, rating: 4.8, reviewCount: 193, featured: false,
     curriculum: { totalSections: 2, totalLessons: 10, totalDuration: '3h 35m', sections: [
@@ -114,7 +114,7 @@ export const uiUxCourses = [
   {
     title: 'Wireframing & Information Architecture',
     description: 'Structure digital products with solid information architecture, then translate it into low- and mid-fidelity wireframes covering site maps, user flows, and content hierarchy.',
-    image: '/assets/images/courses/wireframing-information-architecture.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809441/wireframing-information-architecture.png',
     slug: 'wireframing-information-architecture',
     price: 39.00, rating: 4.6, reviewCount: 141, featured: false,
     curriculum: { totalSections: 2, totalLessons: 10, totalDuration: '3h 10m', sections: [
@@ -142,7 +142,7 @@ export const uiUxCourses = [
   {
     title: 'Advanced Prototyping & Micro-Interactions',
     description: 'Create prototypes with realistic micro-interactions using Figma variables, conditionals, and expressions beyond basic click-throughs.',
-    image: '/assets/images/courses/advanced-prototyping-micro-interactions.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809397/advanced-prototyping-micro-interactions.png',
     slug: 'advanced-prototyping-micro-interactions',
     price: 59.00, rating: 4.9, reviewCount: 112, featured: false,
     curriculum: { totalSections: 2, totalLessons: 10, totalDuration: '3h 55m', sections: [
@@ -170,7 +170,7 @@ export const uiUxCourses = [
   {
     title: 'Accessibility & Inclusive Design (WCAG)',
     description: 'Design and audit digital products against WCAG 2.2 success criteria covering color contrast, focus management, semantic structure, and screen reader compatibility.',
-    image: '/assets/images/courses/accessibility-inclusive-design-wcag.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809201/accessibility-inclusive-design-wcag.png',
     slug: 'accessibility-inclusive-design-wcag',
     price: 49.00, rating: 4.8, reviewCount: 157, featured: false,
     curriculum: { totalSections: 2, totalLessons: 10, totalDuration: '3h 40m', sections: [
@@ -198,7 +198,7 @@ export const uiUxCourses = [
   {
     title: 'Motion Design & UI Animations',
     description: 'Design purposeful UI animations that guide attention and reflect brand personality using After Effects and Lottie for web and app delivery.',
-    image: '/assets/images/courses/motion-design-ui-animations.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809417/motion-design-ui-animations.png',
     slug: 'motion-design-ui-animations',
     price: 69.00, rating: 4.7, reviewCount: 98, featured: false,
     curriculum: { totalSections: 2, totalLessons: 10, totalDuration: '4h 10m', sections: [
@@ -226,7 +226,7 @@ export const uiUxCourses = [
   {
     title: 'UX Writing & Microcopy for Products',
     description: 'Write clear, conversion-focused copy for buttons, error messages, tooltips, onboarding flows, and empty states using a voice and tone framework.',
-    image: '/assets/images/courses/ux-writing-microcopy-products.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809438/ux-writing-microcopy-products.png',
     slug: 'ux-writing-microcopy-products',
     price: 39.00, rating: 4.8, reviewCount: 174, featured: false,
     curriculum: { totalSections: 2, totalLessons: 10, totalDuration: '3h 00m', sections: [
@@ -254,7 +254,7 @@ export const uiUxCourses = [
   {
     title: 'Design Tokens & Multi-Brand Libraries',
     description: 'Architect a token system that powers multiple brand themes from a single component library using W3C Design Token format and Style Dictionary.',
-    image: '/assets/images/courses/design-tokens-multi-brand-libraries.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809405/design-tokens-multi-brand-libraries.png',
     slug: 'design-tokens-multi-brand-libraries',
     price: 79.00, rating: 4.9, reviewCount: 87, featured: false,
     curriculum: { totalSections: 2, totalLessons: 10, totalDuration: '4h 20m', sections: [
@@ -282,7 +282,7 @@ export const uiUxCourses = [
   {
     title: 'Dashboard & Data Visualization UI',
     description: 'Design clear and actionable dashboards applying data visualization best practices, chart selection principles, and information hierarchy for analytics interfaces.',
-    image: '/assets/images/courses/dashboard-data-visualization-ui.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809401/dashboard-data-visualization-ui.png',
     slug: 'dashboard-data-visualization-ui',
     price: 59.00, rating: 4.7, reviewCount: 203, featured: false,
     curriculum: { totalSections: 2, totalLessons: 10, totalDuration: '3h 45m', sections: [
@@ -310,7 +310,7 @@ export const uiUxCourses = [
   {
     title: 'E-Commerce UX & Checkout Optimization',
     description: 'Apply evidence-based UX patterns to design product listing pages, cart flows, and checkout experiences that reduce abandonment and increase conversions.',
-    image: '/assets/images/courses/ecommerce-ux-checkout-optimization.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809406/ecommerce-ux-checkout-optimization.png',
     slug: 'ecommerce-ux-checkout-optimization',
     price: 59.00, rating: 4.8, reviewCount: 230, featured: false,
     curriculum: { totalSections: 2, totalLessons: 10, totalDuration: '3h 30m', sections: [
@@ -338,7 +338,7 @@ export const uiUxCourses = [
   {
     title: 'Design Sprints & Rapid Validation',
     description: 'Run a full five-day Google Design Sprint from problem framing to usability test, adapted for teams of any size including solo designers.',
-    image: '/assets/images/courses/design-sprints-rapid-validation.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809403/design-sprints-rapid-validation.png',
     slug: 'design-sprints-rapid-validation',
     price: 49.00, rating: 4.7, reviewCount: 119, featured: false,
     curriculum: { totalSections: 2, totalLessons: 10, totalDuration: '3h 15m', sections: [
@@ -366,7 +366,7 @@ export const uiUxCourses = [
   {
     title: 'UX Portfolio & Case Study Storytelling',
     description: 'Build a standout UX portfolio by learning how to frame your design process as a narrative and write case studies that answer what hiring managers actually look for.',
-    image: '/assets/images/courses/ux-portfolio-case-study-storytelling.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809435/ux-portfolio-case-study-storytelling.png',
     slug: 'ux-portfolio-case-study-storytelling',
     price: 39.00, rating: 4.8, reviewCount: 288, featured: false,
     curriculum: { totalSections: 2, totalLessons: 10, totalDuration: '2h 55m', sections: [
@@ -394,7 +394,7 @@ export const uiUxCourses = [
   {
     title: 'Pricing Page & Onboarding UX Patterns',
     description: 'Design high-converting pricing pages and frictionless onboarding flows using proven psychological and behavioral UX patterns for SaaS products.',
-    image: '/assets/images/courses/pricing-page-onboarding-ux-patterns.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809420/pricing-page-onboarding-ux-patterns.png',
     slug: 'pricing-page-onboarding-ux-patterns',
     price: 49.00, rating: 4.8, reviewCount: 136, featured: false,
     curriculum: { totalSections: 2, totalLessons: 10, totalDuration: '3h 20m', sections: [
@@ -422,7 +422,7 @@ export const uiUxCourses = [
   {
     title: 'UI/UX Design & Design Systems with Figma',
     description: 'A comprehensive end-to-end course covering UI design principles, UX methodology, and professional design system construction entirely within Figma.',
-    image: '/assets/images/courses/uiux-design-systems-figma-complete.png',
+    image: 'https://res.cloudinary.com/d22swzjn/image/upload/v1795809431/uiux-design-systems-figma-complete.png',
     slug: 'uiux-design-systems-figma-complete',
     price: 99.00, rating: 5.0, reviewCount: 297, featured: true,
     curriculum: { totalSections: 2, totalLessons: 12, totalDuration: '6h 30m', sections: [
