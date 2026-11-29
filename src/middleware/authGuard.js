@@ -9,24 +9,6 @@ import sql from '../db/db.js';
  */
 export async function requireAuth(req, res, next) {
   try {
-    // Try Bearer token from Authorization header first
-    const authHeader = req.headers['authorization'];
-    if (authHeader && authHeader.startsWith('Bearer ')) {
-      const token = authHeader.slice(7);
-      const session = await auth.api.getSession({
-        headers: new Headers({ 
-          authorization: `Bearer ${token}`,
-        }),
-      });
-
-      if (session?.user) {
-        req.user = session.user;
-        req.session = session.session;
-        return next();
-      }
-    }
-
-    // Fallback to session cookie
     const session = await auth.api.getSession({
       headers: fromNodeHeaders(req.headers),
     });
